@@ -1,14 +1,16 @@
-(
-echo # Sentinel-IoT IDS
-echo.
-echo A real-time, software-defined **Network Intrusion Detection ^& Alert System** built with Python, Scikit-learn (Random Forest^), Streamlit, and `ntfy` mobile push notifications.
-echo.
-echo ## Quick Start
-echo.
-echo 1. Install dependencies: `pip install -r requirements.txt`
-echo 2. Train the 46-feature model: `python scripts/train_model.py`
-echo 3. Run in 3 terminals:
-echo    - Detector: `python -m app.detector`
-echo    - Dashboard: `streamlit run app/dashboard.py`
-echo    - Simulator: `python -m app.simulator`
-) > README.md
+# Sentinel-IoT IDS
+
+A real-time, software-defined **Network Intrusion Detection & Alert System** built with Python, Scikit-learn (Random Forest), Streamlit, and `ntfy` mobile push notifications.
+
+## Features
+- **46-Feature Flow Extraction:** Computes statistical, timing, and protocol features inspired by the CICIoT2023 schema.
+- **Random Forest Classifier:** Real-time classification over UDP socket traffic (port `9999`).
+- **Live SOC Dashboard:** Streamlit interface displaying total flows, threat counts, confidence metrics, and traffic velocity curves.
+- **Instant Mobile Alerts:** Asynchronous push notifications via `ntfy.sh`.
+- **12-Vector Traffic Simulator:** Generates benign streams and simulated attacks (DDoS, DoS, PortScan, Mirai, DNS Spoofing, Brute Force, SQL Injection).
+
+## Quick Start
+
+1. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
