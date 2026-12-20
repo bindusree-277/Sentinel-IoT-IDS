@@ -7,3 +7,5 @@ echo models/*.pkl
 echo .env
 echo .venv/
 ) > .gitignore
+__pycache__/
+*.pyc
