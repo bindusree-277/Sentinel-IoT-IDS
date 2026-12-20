@@ -1,0 +1,15 @@
+Timestamp,Flow_ID,Source_IP,Status,Threat_Type,Confidence,Packets_Per_Sec
+13:29:33,1,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:35,2,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:36,3,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.7
+13:29:38,4,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:39,5,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:41,6,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:42,7,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:44,8,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:45,9,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:47,10,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:48,11,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:50,12,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.7
+13:29:51,13,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
+13:29:53,14,127.0.0.1,BENIGN,BenignTraffic,95.00%,10.6
